@@ -15,5 +15,5 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
 
 #### Outputs
 
-* Plot showing the size and shape of the acoustic oscillations in the potential, with and without baryons
+* Plot showing the size and shape of the acoustic oscillations, with and without baryons, with and without dark matter
 * Plot showing the CMB anisotropies for a number of different 'cosmological scenarios' (no dark matter, all dark matter, no cosmological constant, etc.)
