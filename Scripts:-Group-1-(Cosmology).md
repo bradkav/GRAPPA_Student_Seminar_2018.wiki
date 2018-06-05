@@ -6,7 +6,7 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
 
 #### Suggestions
  
-* Calculate the Hubble parameter H(z) and the distance travelled by a photon from the time of recombination. Note that if you change the amount of Dark Matter, baryons and Dark Energy in the Universe, you change this distance.
+* Calculate the Hubble parameter H(z). Use this to calculate the distance travelled by a photon from the time of recombination as well as the size of the sound horizon at recombination D*. Note that if you change the amount of Dark Matter, baryons and Dark Energy in the Universe, you change these distances.
 * Write a function which calculates the 'C_l's for an arbitrary power spectrum of temperature fluctuations. See e.g. Eq. (38) of [arXiv:0802.3688](https://arxiv.org/abs/0802.3688). What does this look like for a scale-invariant (k-independent) power spectrum?
 * Write a function to calculate the power spectrum of primordial density fluctuations from inflation.
 * Neglecting gravity, calculate and plot the acoustic oscillations in the temperature fluctuation Θ (as a function of sound horizon, s) for different modes (i.e. different values of k). See, for example, Fig. 9 of [arXiv:0802.3688](https://arxiv.org/abs/0802.3688).
