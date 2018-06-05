@@ -1,3 +1,10 @@
-Group 2 (Candidates) will be producing scripts for calculating the thermal freeze-out of Dark Matter particles.
+Group 2 (Dark Matter Candidates) will be producing scripts for calculating the thermal freeze-out of Dark Matter particles.
 
 A good reference to start with is the book [Modern Cosmology (2013)](https://www.sciencedirect.com/science/book/9780122191411) by Scott Dodelson, in particular Chapter 3.
+
+#### Checkpoints
+
+#### Outputs
+
+* Plot demonstrating the freeze-out process, showing the number density of particles n/T^3 as a function of the temperature of the Universe, m/T.
+* Plot showing the relic abundance as a function of the particle mass and annihilation cross section.
