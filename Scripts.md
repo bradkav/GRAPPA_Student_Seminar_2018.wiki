@@ -7,4 +7,8 @@ Each group will produce a set of scripts, providing useful Dark Matter-related c
 
 In the links below, we give more detailed guidance concerning what we're looking for and some sensible steps to get you started. We also give some general advice for preparing and maintaining the scripts and using the GitHub repositories.
 
-* [General Advice](Scripts - General Advice)
+* [[General Advice|Scripts: General Advice]]
+* [[Group 1 - CMB|Scripts: Group 1 (Cosmology)]]
+* [[Group 2 - Freeze-out|Scripts: Group 2 (Candidates)]]
+* [[Group 3 - J-factors|Scripts: Group 3 (Indirect)]]
+* [[Group 4 - Scattering rates|Scripts: Group 4 (Direct)]]
