@@ -7,6 +7,8 @@ There are 4 groups, each covering a different topic in the field of Dark Matter:
 * Group 3 - Indirect detection
 * Group 4 - Direct detection
 
+Once we have arranged the different groups, that information will appear here: [[Groups]].
+
 Each group is expected to write a review section of the Dark Matter wiki: [http://www.darkmatterwiki.net/](http://www.darkmatterwiki.net/).
 
 In association with this, each group is also expected to write a number of scripts performing useful calculations. More details can be found in the `scripts_info/` folder. Note, however, that the scripts themselves should be placed in the relevant GitHub repositories for your group:
