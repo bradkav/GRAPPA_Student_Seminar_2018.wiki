@@ -2,9 +2,13 @@ Group 4 (Direct Detection) will be producing scripts for calculating the scatter
 
 A good reference to start with is [arXiv:1002.1912](https://arxiv.org/abs/1002.1912).
 
-#### Checkpoints
+#### Suggestions
 
-
+* Write a function to calculate the Dark Matter velocity distribution. Plot this for illustration.
+* Write a function to calculate the integral over the velocity distribution (often called η).
+* Write a function to calculate the nuclear ('Helm') form factor for a given nucleus.
+* Put these components together to calculate the nuclear recoil spectrum, dR/dE.
+* Calculate the total number of signal events expected in different detectors, for different energy thresholds.
 
 #### Outputs
 
