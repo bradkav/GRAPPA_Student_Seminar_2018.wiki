@@ -4,6 +4,9 @@ A good reference to start with is the book [Modern Cosmology (2013)](https://www
 
 #### Checkpoints
 
+* Calculate the Hubble constant as a function of temperature (thermal evolution)
+* Calculate the equilibrium number density of particles as a function of temperature (for relativistic particles and non-relativistic particles of mass m)
+
 #### Outputs
 
 * Plot demonstrating the freeze-out process, showing the number density of particles n/T^3 as a function of the temperature of the Universe, m/T.
