@@ -1,4 +1,4 @@
-Group 4 (Direct Detection) will be producing scripts for calculating the scattering rate of Dark Matter particles off nuclei.
+Group 4 (Direct Detection) will be producing scripts for calculating the scattering rate of Dark Matter particles off nuclei. The Group 4 repo is here: [GSS2018_Direct](https://github.com/bradkav/GSS2018_Direct).
 
 A good reference to start with is [arXiv:1002.1912](https://arxiv.org/abs/1002.1912).
 
