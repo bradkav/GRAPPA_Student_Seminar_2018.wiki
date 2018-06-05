@@ -1,0 +1,7 @@
+* [[Home]]
+* [[Scripts]]
+   * [[General Advice|Scripts: General Advice]]
+   * [[Group 1 - CMB|Scripts: Group 1 (Cosmology)]]
+   * [[Group 2 - Freeze-out|Scripts: Group 2 (Candidates)]]
+   * [[Group 3 - J-factors|Scripts: Group 3 (Indirect)]]
+   * [[Group 4 - Scattering rates|Scripts: Group 4 (Direct)]]
