@@ -1,4 +1,4 @@
-Group 2 (Dark Matter Candidates) will be producing scripts for calculating the thermal freeze-out of Dark Matter particles.
+Group 2 (Dark Matter Candidates) will be producing scripts for calculating the thermal freeze-out of Dark Matter particles. The Group 2 repo is here: [GSS2018_Candidates](https://github.com/bradkav/GSS2018_Candidates).
 
 A good reference to start with is the book [Modern Cosmology (2013)](https://www.sciencedirect.com/science/book/9780122191411) by Scott Dodelson, in particular Chapter 3.
 
