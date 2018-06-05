@@ -2,10 +2,13 @@ Group 2 (Dark Matter Candidates) will be producing scripts for calculating the t
 
 A good reference to start with is the book [Modern Cosmology (2013)](https://www.sciencedirect.com/science/book/9780122191411) by Scott Dodelson, in particular Chapter 3. You can also check out these lectures: [arXiv:1301.0952](https://arxiv.org/abs/1301.0952).
 
-#### Checkpoints
+#### Suggestions
 
-* Calculate the Hubble constant as a function of temperature (thermal evolution)
-* Calculate the equilibrium number density of particles as a function of temperature (for relativistic particles and non-relativistic particles of mass m)
+* Write a function to calculate the Hubble constant as a function of temperature (thermal evolution of the universe).
+* Write a function to calculate the equilibrium number density of particles as a function of temperature (for relativistic particles and non-relativistic particles of mass m).
+* In the instantaneous freeze-out approximation, write a solver which determines the freeze-out temperature (or equivalently the value of x = T/m when freeze-out occurs) as a function of the annihilation cross section.
+* Use this to calculate the Dark Matter freeze-out density in the Universe, for a range of masses and cross-sections.
+* Can you go beyond this simple approach: freeze-out is not instantaneous, how can this be taken into account? What happens if annihilation proceeds through a massive mediator? How does the mediator affect freeze-out?
 
 #### Outputs
 
