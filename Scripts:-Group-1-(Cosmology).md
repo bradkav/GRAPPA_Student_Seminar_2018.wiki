@@ -10,7 +10,7 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
 * Write a function which calculates the 'C_l's for an arbitrary power spectrum of temperature fluctuations. See e.g. Eq. (38) of [arXiv:0802.3688](https://arxiv.org/abs/0802.3688). What does this look like for a scale-invariant (k-independent) power spectrum?
 * Write a function to calculate the power spectrum of primordial density fluctuations from inflation. This provides the 'initial conditions' for the temperature fluctuations. We now need to evolve these to (and past) the epoch of recombination.
 * Neglecting gravity, calculate and plot the acoustic oscillations in the temperature fluctuation Θ (as a function of sound horizon, s) for different modes (i.e. different values of k). See, for example, Fig. 9 of [arXiv:0802.3688](https://arxiv.org/abs/0802.3688).
-* Evaluating the temperature fluctuation Θ at recombination and using the primordial power spectrum as initial conditions, you can now calculate the CMB anisotropy power spectrum ('C_l's) in this simple approximation.
+* Evaluating the temperature fluctuation Θ at recombination and using the primordial power spectrum as initial conditions, you can now calculate the CMB anisotropy power spectrum ('C_l's) in this simple approximation (ignoring gravitational forces, redshifts, etc.).
 * You can now add more physics - the Doppler Effect, Gravitational Forcing, etc. - to get a better and better approximation to the observed CMB temperature anisotropies.
 
 #### Outputs
