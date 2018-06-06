@@ -10,7 +10,7 @@ Note that there are some differences between python2 and python3 (see [here](htt
 
 Projects in `git` are stored in *repositories* (like this one). We'll be storing these repositories (or 'repos') publicly on [GitHub](https://github.com). It's probably best to make an account on GitHub (for free) so that you can manage your repos more easily.
 
-`Git` can be used from the command line or using desktop applications. There are a number of ways to learn about using `git` and `github`:
+`Git` can be used from the command line or using desktop applications (e.g. [GitHub Desktop](https://desktop.github.com/)). There are a number of ways to learn about using `git` and `github`:
 
 *  Tutorials and guides - [https://guides.github.com](https://guides.github.com). [This 'hello world' example](https://guides.github.com/activities/hello-world/) might be a good place to start.
 *  Video guides, such as those available here: [https://www.youtube.com/user/GitHubGuides](https://www.youtube.com/user/GitHubGuides)
