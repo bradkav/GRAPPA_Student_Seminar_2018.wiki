@@ -7,7 +7,7 @@ There are 4 groups, each covering a different topic in the field of Dark Matter:
 * Group 3 - Indirect detection
 * Group 4 - Direct detection
 
-Once we have arranged the different groups, that information will appear here: [[Groups]].
+Information about who belongs to which group is found here: [[Groups]].
 
 Details conserning the reviews that you will be writing will appear here: [[Review|Dark Matter Review]].
 
