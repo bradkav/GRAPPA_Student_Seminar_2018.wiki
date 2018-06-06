@@ -9,6 +9,7 @@ A good reference to start with is [arXiv:1604.00014](https://arxiv.org/abs/1604.
 * Write a function to calculate the integral of the DM density-squared along a given line-of-sight. 
 * Calculate the J-factor for the Milky Way.
 * Calculate the corresponding factor for DM *decay* rather than annihilation.
+* Most of the time, an emission from DM annihilation/decay can  be mimicked by some astrophysical phenomenon (see e.g. http://adsabs.harvard.edu/abs/2018arXiv180200636G or http://iopscience.iop.org/article/10.1088/1742-6596/718/2/022005/pdf ). The positron excess is an example. Try to estimate the expected positron flux from a nearby pulsar (e.g. Geminga) or few nearby pulsars by using eq. A-4 in https://arxiv.org/pdf/0905.0636.pdf and compare it to the positron flux measured by AMS. Hint: To normalize the expected flux, you can consider eq. 8 in https://arxiv.org/pdf/0812.4457.pdf )
 
 
 #### Outputs
