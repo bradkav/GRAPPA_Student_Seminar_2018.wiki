@@ -11,7 +11,7 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
 * Write a function to calculate the power spectrum of primordial density fluctuations from inflation - see Eq. (3.53) in the [Advanced Cosmology Notes](https://www.dropbox.com/s/glzpfz2xfdbcpvw/AdvCosmo.pdf?dl=0). This provides the 'initial conditions' for the temperature fluctuations. We now need to evolve these to (and past) the epoch of recombination.
 * Consider a fictional universe made up only of photons, with no gravity. Calculate and plot the acoustic oscillations in the temperature fluctuation Θ (as a function of sound horizon, s) for different modes (i.e. different values of k). See, for example, Fig. 9 of [arXiv:0802.3688](https://arxiv.org/abs/0802.3688).
 * Evaluating the correlation function of the temperature fluctuations Θ at recombination and using the primordial power spectrum as initial conditions, you can now calculate the CMB anisotropy power spectrum ('C_l's) in this simple approximation (ignoring gravitational forces, redshifts, etc.).
-* You can now add more physics - the Doppler Effect, Gravitational Forcing, Baryon Loading, etc. - to get a better and better approximation to the observed CMB temperature anisotropies.
+* Consider now a more realistic universe - including photons, baryons and dark matter. This will require you to add more physics (step by step) - the Doppler Effect, Gravitational Forcing, Baryon Loading, etc. - to get a better and better approximation to the observed CMB temperature anisotropies. Evaluate the 'C_l's in this case.
 
 #### Outputs
 
