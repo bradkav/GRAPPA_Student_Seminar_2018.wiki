@@ -4,7 +4,7 @@ A good reference to start with is [arXiv:1002.1912](https://arxiv.org/abs/1002.1
 
 #### Suggestions
 
-* Write a function to calculate the Dark Matter velocity distribution. Plot this for illustration. You can check your expressions here - [SHM_summary.pdf](https://github.com/bradkav/GRAPPA_Student_Seminar_2018/notes/SHM_summary.pdf) - but its worth trying to do the calculation yourself.
+* Write a function to calculate the Dark Matter velocity distribution. Plot this for illustration. You can check your expressions here - [SHM_summary.pdf](https://github.com/bradkav/GRAPPA_Student_Seminar_2018/blob/master/notes/SHM_summary.pdf) - but its worth trying to do the calculation yourself.
 * Write a function to calculate the integral over the velocity distribution (often called η).
 * Write a function to calculate the nuclear ('Helm') form factor for a given nucleus.
 * Put these components together to calculate the nuclear recoil spectrum, dR/dE.
