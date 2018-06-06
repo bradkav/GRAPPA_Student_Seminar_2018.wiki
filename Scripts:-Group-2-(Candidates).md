@@ -6,8 +6,9 @@ A good reference to start with is the book [Modern Cosmology (2013)](https://www
 
 * Write a function to calculate the Hubble constant as a function of temperature (thermal evolution of the universe).
 * Write a function to calculate the equilibrium number density of particles as a function of temperature (for relativistic particles and non-relativistic particles of mass m).
-* In the instantaneous freeze-out approximation, write a solver which determines the freeze-out temperature (or equivalently the value of x = T/m when freeze-out occurs) as a function of the annihilation cross section.
-* Use this to calculate the Dark Matter freeze-out density in the Universe, for a range of masses and cross-sections.
+* In the instantaneous freeze-out approximation, write a solver which determines the freeze-out temperature for hot dark matter relic, and the value of x = T/m when freeze-out occurs for a cold dark matter relic, as a function of the annihilation cross section.
+* Use this to calculate the Dark Matter freeze-out density in the Universe for the cold dark matter case (WIMP miracle)
+* Generalize the above expression for a simple expression of the annihilation cross section (e.g. eq. 4 in [arXiv:1301.0952](https://arxiv.org/abs/1301.09529))
 * Can you go beyond this simple approach: freeze-out is not instantaneous, how can this be taken into account? What happens if annihilation proceeds through a massive mediator? How does the mediator affect freeze-out?
 
 #### Outputs
