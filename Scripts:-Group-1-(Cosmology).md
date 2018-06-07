@@ -15,7 +15,7 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
     * Include the most basic effects of Baryon loading, by including the R parameter (which accounts for the Baryon momentum). See Eqs. (100) and (101) in [arXiv:0802.3688](https://arxiv.org/abs/0802.3688). Assume for now that R and the potentials are constant. How does this affect the C_l's?
     * In reality, the Baryon-Photon momentum ratio R varies as a function of time (see Eq. (47) in [arXiv:0802.3688](https://arxiv.org/abs/0802.3688)). Using the equations of motion of the system, numerically evolve the observed temperature fluctuations (ϴ + Ψ) from t = 0 until recombination. Include the time variation of R but assume that the potentials remain constant. How do the C_l's look? Vary the baryon density, which appears in the normalisation of R to see what effect it has.
     * The effects of small scale damping (coming from, among other things, the finite mean free path of the photons) can be included approximately by adding an exponential cut-off to the integral of k - see e.g. Eq. (12) of [astro-ph/9406050](https://arxiv.org/abs/astro-ph/9406050).
-* Eventually, we may want to include the co-evolution of ϴ, Ψ, density perturbations, etc. ('linearised evolution') but for now let's see how far we can get with these simple approximations and try to understand where different parameters (baryon density, DM density, etc.) appear.
+* Eventually, we may want to include the full co-evolution of ϴ, Ψ, density perturbations, etc. ('linearised evolution') but for now let's see how far we can get with these simple approximations and try to understand where different parameters (baryon density, DM density, etc.) appear.
 
 #### Outputs
 
