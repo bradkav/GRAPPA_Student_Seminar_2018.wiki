@@ -10,6 +10,7 @@ A good reference to start with is [arXiv:1002.1912](https://arxiv.org/abs/1002.1
 * Put these components together to calculate the nuclear recoil spectrum, dR/dE. It may be useful to calculate the rate as a function of the spin-independent DM-proton cross section σp_SI (see e.g. Sec. IIA in [arXiv:1410.8051](https://arxiv.org/abs/1410.8051)).
 * Calculate the total number of signal events expected in different detectors, for different energy thresholds.
 * Write similar functions for calculating the scattering rate for spin-dependent (SD) interactions.
+* 
 
 #### Outputs
 
