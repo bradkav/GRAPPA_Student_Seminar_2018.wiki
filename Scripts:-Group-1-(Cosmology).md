@@ -13,6 +13,8 @@ It's a little tricky to jump straight in at the deep end of plotting the CMB, so
 * Evaluating the correlation function of the temperature fluctuations Θ at recombination and using the primordial power spectrum as initial conditions, you can now calculate the CMB anisotropy power spectrum ('C_l's) in this simple approximation (ignoring gravitational forces, redshifts, etc.).
 * Consider now a more realistic universe - including photons, baryons and dark matter. This will require you to add more physics (step by step) - the Doppler Effect, Gravitational Forcing, Baryon Loading, etc. - to get a better and better approximation to the observed CMB temperature anisotropies. Try this:
     * Include the most basic effects of Baryon loading, by including the R parameter (which accounts for the Baryon momentum). See Eqs. (100) and (101) in [arXiv:0802.3688](https://arxiv.org/abs/0802.3688). Assume for now that R and the potentials are constant. How does this affect the C_l's?
+    * In reality, the Baryon-Photon momentum ratio R varies as a function of time (see Eq. (47) in [arXiv:0802.3688](https://arxiv.org/abs/0802.3688)). Using the equations of motion of the system, numerically evolve the observed temperature fluctuations (ϴ + Ψ) from t = 0 until recombination. Include the time variation of R but assume that the potentials remain constant. How do the C_l's look? Vary the baryon density, which appears in the normalisation of R to see what effect it has.
+* Eventually, we may want to include the co-evolution of ϴ, Ψ, density perturbations, etc. ('linearised evolution') but for now let's see how far we can get with these simple approximations and try to understand where different parameters (baryon density, DM density, etc.) appear.
 
 #### Outputs
 
