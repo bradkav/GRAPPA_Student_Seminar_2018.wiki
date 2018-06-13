@@ -10,6 +10,7 @@ A good reference to start with is the book [Modern Cosmology (2013)](https://www
 * Use this to calculate the Dark Matter freeze-out density in the Universe for the cold dark matter case (WIMP miracle)
 * Generalize the above calculation for a simple expression of the annihilation cross section that includes the DM and mediator mass (e.g. eq. 4 in [arXiv:1301.0952](https://arxiv.org/abs/1301.09529))
 * Can you go beyond this simple approach: freeze-out is not instantaneous, how can this be taken into account? What happens if annihilation proceeds through a massive mediator? How does the mediator affect freeze-out?
+useful references are [Gondolo&Gelmini](http://adsabs.harvard.edu/abs/1991NuPhB.360..145G) and [Steigman](https://arxiv.org/pdf/1204.3622.pdf)
 
 #### Outputs
 
